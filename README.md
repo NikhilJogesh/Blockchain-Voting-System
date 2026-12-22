@@ -1,5 +1,9 @@
 # SecureVote
 
+Campus election app with a Solidity contract that checks voter eligibility, records ballot commitments and tallies revealed votes.
+
+![SecureVote interface running locally](preview.jpg)
+
 SecureVote is a blockchain-backed campus election system built around a Solidity smart contract and a commit–reveal voting protocol.
 
 It is designed for small institutional elections such as class representatives, club committees, or fest teams. The blockchain contract is the source of truth for election configuration, voter eligibility, commitments, reveals, finalization, and audit events. The frontend does not use fake elections, mock vote counts, fabricated transaction hashes, static production JSON, or in-memory production storage.
