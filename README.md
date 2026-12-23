@@ -2,7 +2,7 @@
 
 Campus election app with a Solidity contract that checks voter eligibility, records ballot commitments and tallies revealed votes.
 
-[Try the interactive example and watch the walkthrough](https://nikhiljogesh.vercel.app/#Blockchain-Voting-System)
+[Watch the walkthrough](https://nikhiljogesh.vercel.app/#Blockchain-Voting-System)
 
 ![SecureVote interface running locally](preview.jpg)
 
